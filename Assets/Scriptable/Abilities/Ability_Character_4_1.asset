@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f91fa881dff9c78468412a84f6c1b826, type: 3}
+  m_Name: Ability_Character_4_1
+  m_EditorClassIdentifier: 
+  maxCooldown: 4
+  effects: []
+  targetStrategy:
+    rid: 3289879849117155450
+  abilityID: 0
+  animationStateName: Ability_1
+  references:
+    version: 2
+    RefIds:
+    - rid: 3289879849117155450
+      type: {class: TargetSelf, ns: , asm: Assembly-CSharp}
+      data: 

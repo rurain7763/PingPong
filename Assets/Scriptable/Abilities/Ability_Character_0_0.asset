@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faa5235dd973940428d3a783193cf828, type: 3}
+  m_Name: Ability_Character_0_0
+  m_EditorClassIdentifier: 
+  maxCooldown: 0
+  effects: []
+  targetStrategy:
+    rid: 3289879849117155447
+  abilityID: 0
+  playCutscene: 0
+  attackAnimationStateName: Attack
+  hitVFXName: BlueHitVFX
+  references:
+    version: 2
+    RefIds:
+    - rid: 3289879849117155447
+      type: {class: SelectedEnemy, ns: , asm: Assembly-CSharp}
+      data:
+        includeDead: 0

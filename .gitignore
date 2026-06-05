@@ -5,6 +5,22 @@
 # Recommended: add any editor/OS/tool-specific ignore rules from the Global/ templates as needed.
 # See: https://github.com/github/gitignore/tree/main/Global
 #
+
+# External asset packages
+# 실제 프로젝트에서 사용하는 리소스만 Assets/Resources 등에 복사해 관리하고,
+# 원본 에셋팩 폴더는 저장소에 포함하지 않습니다.
+Assets/Casual Game Sounds U6/
+Assets/Epic Game Music Collection -Free/
+Assets/Universal Sound FX/
+Assets/Epic Toon FX/
+Assets/Layer Lab/
+
+Assets/Casual Game Sounds U6.meta
+Assets/Epic Game Music Collection -Free.meta
+Assets/Universal Sound FX.meta
+Assets/Epic Toon FX.meta
+Assets/Layer Lab.meta
+
 .utmp/
 /[Ll]ibrary/
 /[Tt]emp/

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f91fa881dff9c78468412a84f6c1b826, type: 3}
+  m_Name: Ability_Character_1_2
+  m_EditorClassIdentifier: 
+  maxCooldown: 5
+  effects: []
+  targetStrategy:
+    rid: 3289879986356355509
+  abilityID: 0
+  playCutscene: 1
+  animationStateName: Ability_2
+  references:
+    version: 2
+    RefIds:
+    - rid: 3289879986356355509
+      type: {class: AllAllies, ns: , asm: Assembly-CSharp}
+      data:
+        includeDead: 0
+        includeSelf: 1
